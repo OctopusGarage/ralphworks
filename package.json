@@ -63,9 +63,11 @@
   "license": "MIT",
   "pnpm": {
     "overrides": {
-      "@earendil-works/pi-coding-agent>minimatch": "11.0.1",
+      "cross-spawn@7.0.6": "7.1.2",
+      "semver@7.8.5": "7.8.6",
+      "@earendil-works/pi-coding-agent>minimatch": "11.0.10",
       "@earendil-works/pi-coding-agent>undici": "8.12.2",
-      "hono": "4.13.16",
+      "hono": "4.13.26",
       "@hono/node-server": "2.1.6"
     },
     "patchedDependencies": {
